@@ -16,5 +16,5 @@ There are 4 subfolders for Android ROMs:
 Contains only one subfolder, /root or one image, root.img. Path to this folder/image is passed to Ubuntu via cmdline, and Ubuntu mounts is as its root.
 
 ### Generic Linux ROM
-Must contain only file to be recognized by MultiROM as valid ROM folder - `rom_info.txt`. This file contains full info about which folder should be passed as root via command line, what parametrs to pass in command line, etc.  
+Must contain only file to be recognized by MultiROM as valid ROM folder - `rom_info.txt`. This file contains full info about which folder should be passed as root via command line, what parametrs to pass in command line, etc. More info about that in [[Add support for new ROM type]].
 Other than that, it can contain whatever the ROM needs.
