@@ -7,6 +7,6 @@ Since v5, MultiROM should be able to boot any Linux ROM without changing anythin
 Create new ROM folder (see [[Storing ROMs]] to know where) and put the `rom_info.txt` file with proper configuration in there. You usually also want to put root folder or image there. That is all.
 
 ### Creating installation for ROM
-This is actually a problem. I use [modified recovery](https://github.com/Tasssadar/Team-Win-Recovery-Project) to install Android and Ubuntu. You could just add your ROM and send a pull request, but I guess that your probably don't want to edit that code.  
+This is actually a problem. I use [modified recovery](https://github.com/Tasssadar/Team-Win-Recovery-Project) to install Android and Ubuntu. You could just add your ROM and send a pull request, but I guess that you probably don't want to edit that code.  
 You could use flashable ZIP files. They just have to create new ROM folder and put `rom_info.txt` and root in there.
 Or, finally, you can just `adb push` all the files.
