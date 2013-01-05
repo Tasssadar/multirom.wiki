@@ -4,7 +4,11 @@ MultiROM stores ROMs in following folders:
 * `/data/media/multirom/roms/` (internal memory)
 * `/multirom/` (usb drives)
 
-Subfolders in these locations are actual ROMs. Names of the folders are used as ROMs names.
+Subfolders in these locations are actual ROMs. Names of the folders are used as ROMs names.  
+
+Note that you can't access `/sdcard/multirom` in Android, because it has `chown root:root && chmod 770`. The `/sdcard` is not direct symlink, but mounted fuse filesystem, which does not run with root privilegies, rendering it unable to enter multirom directory. It will look like `/sdcard/multirom` is empty, but it is not - you have to go to `/data/media/multirom`. It is like that because Android's MediaScanner kept scanning the folder, which generated unnecessary battery drain.  
+MTP access via computer will also do the same thing - it will look like multirom directory is empty.  
+Recovery can acces `/sdcard` without problem, so if you need to `adb push` something in there, just reboot to recovery.
 ### Android ROMs
 There are 4 subfolders for Android ROMs:  
 * **/boot**: contains init binary, init*.rc and ueventd*.rc and default.prop files. These are copyed to / at boot, so that ROM has it's correct rc files and init binary.  
