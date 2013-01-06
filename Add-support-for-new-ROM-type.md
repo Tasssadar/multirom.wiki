@@ -12,5 +12,5 @@ You could use flashable ZIP files. They just have to create new ROM folder and p
 Or, finally, you can just `adb push` all the files.
 
 #### Using ZIP file
-You can create installation ZIP file using template in [/ref_install_zip](https://github.com/Tasssadar/multirom/tree/nexus7/ref_install_zip).
+You can create installation ZIP file using template in [/ref_install_zip](https://github.com/Tasssadar/multirom/tree/nexus7/ref_install_zip).  
 Size of the root.tar.gz is limited by free RAM, as it is extracted into /tmp, usually max ~850MB.
