@@ -4,6 +4,7 @@ This wiki is related only to Nexus 7 version of MultiROM.
 * [[Booting Linux based ROMs using kexec]] - How MultiROM boots linux-based ROMs using kexec (eg. Ubuntu)
 * [[Add support for new ROM type]] - How to make your ROM (as in port of some linux OS) working with MultiROM
 * [[run on boot scripts]] - MultiROM can run bash scripts before ROM is booted (for advanced users)
+
 ### MultiROM logs
 MultiROM logs everything into kmsg. Usually, when some error happens during boot, it will create `/sdcard/multirom/error.txt` file in which is dmesg exported. If it does not, you can reboot to recovery and get kmesg from last boot from file `/proc/last_kmsg`. This only lasts through one reboot.  
 
