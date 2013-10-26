@@ -3,7 +3,7 @@
 <!-- EDITOR'S NOTE
 The wikipage for each device must be named after it's codename, to reduce confusion. For example:
 
-* [[Name of Device|Codename]]
+1. [[Name of Device|Codename]]
 
 Only the **Name of Device** will be displayed as link text. It will link to the page **Codename**.
 -->
@@ -12,7 +12,7 @@ Only the **Name of Device** will be displayed as link text. It will link to the 
 
 ### Instructions
 
-* [[Installing MultiROM|Grouper Installing MultiROM]] - How to install MultiROM, a custom kernel that supports kexec, and a specially modified TWRP recovery.
-* [[Android ROM Multi-boot|Grouper Android ROM Multi-boot]] - How to install two or more Android ROMs side by side.
-* [[Linux|Grouper Linux]] - How to install various Linux distros. Known supported distros on the Nexus 7 (2012) include Ubuntu Touch, Ubuntu Desktop, Bodhi Linux, Mer + KDE Plasma Active, Arch Linux, and more.
-* [[USB Drive Installation|Grouper USB Drive Installation]] - Install ROMs or Linux distros to external storage for booting with MultiROM.
+1. [[Installing MultiROM|Grouper Installing MultiROM]] - How to install MultiROM, a custom kernel that supports kexec, and a specially modified TWRP recovery.
+2. [[Android ROM Multi-boot|Grouper Android ROM Multi-boot]] - How to install two or more Android ROMs side by side.
+3. [[Linux|Grouper Linux]] - How to install various Linux distros. Known supported distros on the Nexus 7 (2012) include Ubuntu Touch, Ubuntu Desktop, Bodhi Linux, Mer + KDE Plasma Active, Arch Linux, and more.
+4. [[USB Drive Installation|Grouper USB Drive Installation]] - Install ROMs or Linux distros to external storage for booting with MultiROM.
