@@ -10,7 +10,7 @@ Only the **Name of Device** will be displayed as link text. It will link to the 
 
 [XDA Thread](http://forum.xda-developers.com/showthread.php?t=2472295)
 
-## Instructions
+### Installation and Usage
 
 * [[Installing MultiROM|Mako Installing MultiROM]] - How to install MultiROM, a custom kernel that supports kexec, and a specially modified TWRP recovery.
 * [[Android ROM Multi-boot|Mako Android ROM Multi-boot]] - How to install two or more Android ROMs side by side.
