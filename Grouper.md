@@ -20,3 +20,4 @@ Only the **Name of Device** will be displayed as link text. It will link to the 
 ### List of Linux distros
 
 * [Arch Linux (updated)](http://forum.xda-developers.com/showthread.php?t=2368304)
+  * [Install KDE on Arch Linux](http://forum.xda-developers.com/showpost.php?p=43176617&postcount=243)
