@@ -1,4 +1,20 @@
-This wiki is related only to Nexus 7 version of MultiROM.
+> **Note:** This wiki is related only to Nexus 7 version of MultiROM. The Github repo for the unofficial Nexus 4 version can be found [here.](https://github.com/oblikas/multirom-1/)
+
+(quick description of multiROM needed here)
+
+### User Guide
+
+Guides detailing the use and installation of MultiROM. (This will one day replace the forum instructions with a cleaner, community editable wiki)
+
+* [[Introduction]] - What is MultiROM? What can I do with it?
+* [[Installing MultiROM]] - How to install MultiROM, a custom kernel that supports kexec, and a specially modified TWRP recovery.
+* [[Android ROM Multi-boot]] - How to install two or more Android ROMs side by side.
+* [[Linux]] - How to install various Linux distros supporting the Nexus 7. Known supported distros include Ubuntu Touch, Ubuntu Desktop, Bodhi Linux, Mer + KDE Plasma Active, Arch Linux, and more.
+* [[USB Drive Installation]] - Install ROMs or Linux distros to external storage for booting with MultiROM.
+
+### Developer Notes
+
+Notes on how MultiROM actually works.
 
 * [[Storing ROMs]] - Explains how MultiROM stores ROMs.
 * [[Booting Linux based ROMs using kexec]] - How MultiROM boots linux-based ROMs using kexec (eg. Ubuntu)
@@ -6,6 +22,7 @@ This wiki is related only to Nexus 7 version of MultiROM.
 * [[run on boot scripts]] - MultiROM can run bash scripts before ROM is booted (for advanced users)
 
 ### MultiROM logs
+
 MultiROM logs everything into kmsg. Usually, when some error happens during boot, it will create `/sdcard/multirom/error.txt` file in which is dmesg exported. If it does not, you can reboot to recovery and get kmesg from last boot from file `/proc/last_kmsg`. This only lasts through one reboot.  
 
 All MultiROM's messages are prefixed with `multirom`, so you can just `grep` for that.  
