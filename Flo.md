@@ -1,4 +1,4 @@
-# Google Nexus 7 (2013) [flo]
+## Google Nexus 7 (2013) [flo]
 
 <!-- EDITOR'S NOTE
 The wikipage for each device must be named after it's codename, to reduce confusion. For example:
