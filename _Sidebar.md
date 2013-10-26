@@ -1,0 +1,32 @@
+### About
+
+* [[Home]]
+* [[Introduction]]
+
+### Devices
+
+<!-- EDITOR'S NOTE
+
+The wikipage for each device must be named after it's codename, to reduce confusion.
+
+* [[Name of Device|Codename]]
+
+Only the **Name of Device** will be displayed as link text. It will link to the page **Codename**.
+
+-->
+
+* [[Google Nexus 7 (2013) [flo]|Flo]]
+* [[Google Nexus 4 [mako]|Mako]]
+* [[Google Nexus 7 (2012) [grouper]|Grouper]]
+
+### Developer Notes
+
+* [[Storing ROMs]]
+* [[Booting Linux based ROMs using kexec]]
+* [[Add support for new ROM type]]
+* [[run on boot scripts]]
+* [[MultiROM Logs]]
+
+---
+
+* [Edit This Sidebar](https://github.com/Tasssadar/multirom/wiki/_Sidebar/edit)
