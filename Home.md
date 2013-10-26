@@ -1,20 +1,53 @@
-> **Note:** This wiki is related only to Nexus 7 version of MultiROM. The Github repo for the unofficial Nexus 4 version can be found [here.](https://github.com/oblikas/multirom-1/)
-
 (quick description of multiROM needed here)
 
 This wiki will one day replace the [official forum instructions on XDA](http://forum.xda-developers.com/showthread.php?t=2011403) with cleaner and community editable guides.
 
-### User Guide
+## User Guides
 
-Guides detailing the use and installation of MultiROM. 
+Guides detailing the use and installation of MultiROM, divided by device variant.
 
 * [[Introduction]] - What is MultiROM? What can I do with it?
-* [[Installing MultiROM]] - How to install MultiROM, a custom kernel that supports kexec, and a specially modified TWRP recovery.
-* [[Android ROM Multi-boot]] - How to install two or more Android ROMs side by side.
-* [[Linux]] - How to install various Linux distros supporting the Nexus 7. Known supported distros include Ubuntu Touch, Ubuntu Desktop, Bodhi Linux, Mer + KDE Plasma Active, Arch Linux, and more.
-* [[USB Drive Installation]] - Install ROMs or Linux distros to external storage for booting with MultiROM.
 
-### Developer Notes
+<!-- EDITOR'S COMMENT:
+
+All wikipages pertaining to a device needs to be prefixed with the unique codename that it uses, so that similar guides can be kept separate. For example, for a device called `sholes`:
+
+* [[Sholes Installing]] - How to install on a device called `sholes`.
+
+For cleaner links, you can change the wikilink text to something different from the actual page name:
+
+* [[Page|Sholes Page]] - This link will display the text `Page`, and send you to the page `Sholes Page`.
+
+-->
+
+### Google Nexus 7 (2013) [flo]
+
+[XDA Thread](http://forum.xda-developers.com/showthread.php?t=2457063)
+
+* [[Installing MultiROM|Flo Installing MultiROM]] - How to install MultiROM, a custom kernel that supports kexec, and a specially modified TWRP recovery.
+* [[Android ROM Multi-boot|Flo Android ROM Multi-boot]] - How to install two or more Android ROMs side by side.
+* [[Linux|Flo Linux]] - How to install various Linux distros, such as Ubuntu Touch.
+* [[USB Drive Installation|Flo USB Drive Installation]] - Install ROMs or Linux distros to external storage for booting with MultiROM.
+
+### Google Nexus 4 [mako]
+
+[XDA Thread](http://forum.xda-developers.com/showthread.php?t=2472295)
+
+* [[Installing MultiROM|Mako Installing MultiROM]] - How to install MultiROM, a custom kernel that supports kexec, and a specially modified TWRP recovery.
+* [[Android ROM Multi-boot|Mako Android ROM Multi-boot]] - How to install two or more Android ROMs side by side.
+* [[Linux|Mako Linux]] - How to install various Linux distros, such as Ubuntu Touch.
+* [[USB Drive Installation|Mako USB Drive Installation]] - Install ROMs or Linux distros to external storage for booting with MultiROM.
+
+### Google Nexus 7 (2012) [grouper]
+
+[XDA Thread](http://forum.xda-developers.com/showthread.php?t=2011403)
+
+* [[Installing MultiROM|Grouper Installing MultiROM]] - How to install MultiROM, a custom kernel that supports kexec, and a specially modified TWRP recovery.
+* [[Android ROM Multi-boot|Grouper Android ROM Multi-boot]] - How to install two or more Android ROMs side by side.
+* [[Linux|Grouper Linux]] - How to install various Linux distros. Known supported distros on the Nexus 7 (2012) include Ubuntu Touch, Ubuntu Desktop, Bodhi Linux, Mer + KDE Plasma Active, Arch Linux, and more.
+* [[USB Drive Installation|Grouper USB Drive Installation]] - Install ROMs or Linux distros to external storage for booting with MultiROM.
+
+## Developer Notes
 
 Notes on how MultiROM actually works.
 
