@@ -29,4 +29,4 @@ Only the **Name of Device** will be displayed as link text. It will link to the 
 
 ---
 
-* [Edit This Sidebar](https://github.com/Tasssadar/multirom/wiki/_Sidebar/edit)
+* [Edit This Sidebar](https://github.com/Tasssadar/multirom/wiki/_Sidebar/_edit)
