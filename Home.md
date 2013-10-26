@@ -1,14 +1,10 @@
 > This wiki will one day replace the official forum instructions on XDA with cleaner and community editable guides.
 
-MultiROM is one-of-a-kind multi-boot mod, working on certain Android devices. It can boot any Android ROM as well as other systems such as Ubuntu Touch, Linux, and WebOS. The main part of MultiROM is a boot manager, which appears every time your device starts and lets you choose ROM to boot.
-
-See MultiROM in action in [this YouTube video.](https://www.youtube.com/watch?v=JDnDNxqfSaw)
+MultiROM is one-of-a-kind multi-boot mod that can boot any Android ROM as well as other systems such as Ubuntu Touch, Linux, and WebOS. The main part of MultiROM is a boot manager, which appears every time your device starts and lets you choose ROM to boot. See MultiROM in action in [this YouTube video.](https://www.youtube.com/watch?v=JDnDNxqfSaw)
 
 For more information, read the [[Introduction]].
 
 ---
-
-To install MultiROM, check out the installation guide for your device below in the sidebar. You can also find supplementary information about the workings of MultiROM for developers.
 
 #### Features
 
@@ -23,7 +19,7 @@ This whole thing is basically one giant hack - none of these systems are made wi
 
 Make backups. Always.
 
-### User Guides
+### Installation
 
 <!-- EDITOR'S NOTE
 The wikipage for each device must be named after it's codename, to reduce confusion. For example:
