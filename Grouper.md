@@ -1,7 +1,7 @@
 ## Google Nexus 7 (2012) [grouper]
 
 <!-- EDITOR'S NOTE
-The wikipage for each device must be named after it's codename, to reduce confusion. For example:
+Every wikipage about a certain device must be prefixed with it's codename to reduce confusion. For example:
 
 1. [[Name of Device|Codename]]
 
