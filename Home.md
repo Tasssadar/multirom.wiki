@@ -2,9 +2,11 @@
 
 (quick description of multiROM needed here)
 
+This wiki will one day replace the [official forum instructions on XDA](http://forum.xda-developers.com/showthread.php?t=2011403) with cleaner and community editable guides.
+
 ### User Guide
 
-Guides detailing the use and installation of MultiROM. (This will one day replace the forum instructions with a cleaner, community editable wiki)
+Guides detailing the use and installation of MultiROM. 
 
 * [[Introduction]] - What is MultiROM? What can I do with it?
 * [[Installing MultiROM]] - How to install MultiROM, a custom kernel that supports kexec, and a specially modified TWRP recovery.
