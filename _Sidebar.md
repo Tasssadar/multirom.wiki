@@ -3,7 +3,7 @@
 * [[Home]]
 * [[Introduction]]
 
-### Devices
+### Installation
 
 <!-- EDITOR'S NOTE
 
