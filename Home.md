@@ -1,6 +1,14 @@
 > This wiki will one day replace the official forum instructions on XDA with cleaner and community editable guides.
 
-MultiROM is one-of-a-kind multi-boot mod for Nexus 7. It can boot any Android ROM as well as other systems like Ubuntu Touch, Plasma Active, Bohdi Linux or WebOS port.Besides booting from device's internal memory, MultiROM can boot from USB drive connected to the device via OTG cable. The main part of MultiROM is a boot manager, which appears every time your device starts and lets you choose ROM to boot. You can see how it looks on the left image below and in gallery. ROMs are installed and managed via modified TWRP recovery. You can use standard ZIP files to install secondary Android ROMs, daily prebuilt image files to install Ubuntu Touch and MultiROM even has its own installer system, which can be used to ship other Linux-based systems.
+MultiROM is one-of-a-kind multi-boot mod, working on certain Android devices. It can boot any Android ROM as well as other systems such as Ubuntu Touch, Linux, and WebOS. The main part of MultiROM is a boot manager, which appears every time your device starts and lets you choose ROM to boot.
+
+See MultiROM in action in [this YouTube video.](https://www.youtube.com/watch?v=JDnDNxqfSaw)
+
+For more information, read the [[Introduction]].
+
+---
+
+To install MultiROM, check out the installation guide for your device below in the sidebar. You can also find supplementary information about the workings of MultiROM for developers.
 
 #### Features
 
