@@ -30,7 +30,7 @@ Only the **Name of Device** will be displayed as link text. It will link to the 
 
 (discontinued)
 
-* [[LG Optimus One/P500/V|P500]]
+* [[LG Optimus One/P500/V [P500]|P500]]
 
 ### Developer Notes
 
