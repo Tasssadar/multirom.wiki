@@ -23,7 +23,7 @@ Only the **Name of Device** will be displayed as link text. It will link to the 
 
 (unofficial ports by Oblikas)
 
-* [[Samsung Galaxy S4 AT&T and GPE [i9505]|i9505]]
+* [[Samsung Galaxy S IV (AT&T and GPE) [i9505]|i9505]]
 * [[HTC One [M7]|M7]]
 
 ---
