@@ -3,7 +3,7 @@
 * [[Home]]
 * [[Introduction]]
 * [[Using MultiROM]]
-* [[MultiROM Maintainers]]
+* [[Maintainers]]
 
 ### Installation
 
