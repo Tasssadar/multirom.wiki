@@ -10,7 +10,7 @@
 
 ### Status
 
-* USB Host booting supported (but only with a special kernel and a USB Y-Cable 
+* USB Host booting supported (but only with a special kernel and a USB Y-Cable)
 * Alternative Operating Systems
   * Ubuntu Touch
   * Firefox OS
