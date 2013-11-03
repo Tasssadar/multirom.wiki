@@ -12,11 +12,7 @@
 
 * Can install or boot ROMs through USB Host
 * Ported Linux Distros
-  * Ubuntu Touch
-  * Mer + KDE Plasma Active
-  * Arch Linux
-  * Ubuntu Desktop (discontinued after 13.04)
-  * Bodhi Linux (discontinued in October 2013)
+  * Firefox OS
 
 ### Installation and Usage
 
