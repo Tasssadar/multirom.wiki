@@ -6,9 +6,9 @@ For more information, read the [[Introduction]]. After reading that, check the s
 
 #### Screenshots and Videos
 
-See [MultiROM in action](http://www.youtube.com/watch?v=JDnDNxqfSaw) in this video.
-
 ![](http://i.imgur.com/hubXIXa.png)
+
+See [MultiROM in action](http://www.youtube.com/watch?v=JDnDNxqfSaw) in this video.
 
 #### Features
 
