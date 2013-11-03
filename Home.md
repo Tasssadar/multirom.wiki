@@ -2,7 +2,9 @@
 
 MultiROM gives your device the ability to install and boot multiple Android ROMs, or even other Linux based operating systems alongside each other.
 
-The primary component of MultiROM is a boot manager, which appears every time your device starts and lets you choose ROM to boot. See MultiROM in action in [this YouTube video.](https://www.youtube.com/watch?v=JDnDNxqfSaw)
+The primary component of MultiROM is a boot manager, which appears every time your device starts and lets you choose ROM to boot. See MultiROM in action by clicking the YouTube link in the image below:
+
+[![MultiROM in Action](http://img.youtube.com/vi/JDnDNxqfSaw/0.jpg)](http://www.youtube.com/watch?v=JDnDNxqfSaw)
 
 For more information, read the [[Introduction]]. After reading that, check the sidebar to start installing MultiROM, check the sidebar. The sidebar also contains developer documentation, for modders and porters.
 
