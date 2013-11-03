@@ -1,4 +1,4 @@
-> This wiki will one day replace the official forum instructions on XDA, with cleaner and community editable guides.
+> This wiki is still under construction, but will one day replace our dispatriate forum threads with cleaner and community editable guides.
 
 MultiROM gives your device the ability to install and boot multiple Android ROMs, or even other Linux based operating systems alongside each other.
 
