@@ -11,7 +11,7 @@ For more information, read the [[Introduction]]. To install MultiROM, or for dev
 * Multiboot any number of Android ROMs
 * Restore nandroid backup as secondary ROM
 * Use for example Ubuntu Touch or Desktop alongside with Android, without the need of device formatting
-* Boot from USB drive attached via OTG cable
+* Boot from USB drive attached via OTG cable (on supported devices)
 
 #### WARNING
 
