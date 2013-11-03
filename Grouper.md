@@ -10,7 +10,7 @@
 
 ### Status
 
-* Can install boot ROMs through USB Host
+* Can install or boot ROMs through USB Host
 * Ported Linux Distros
   * Ubuntu Touch
   * Mer + KDE Plasma Active
