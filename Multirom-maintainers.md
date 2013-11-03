@@ -1,0 +1,20 @@
+## Tasssadar
+
+The original creator of MultiROM.
+
+### Devices Maintained
+
+* LG Optimus One/P500/V
+* Nexus 7 (2012)
+* Nexus 4
+* Nexus 7 (2013)
+
+## Oblikas
+
+An unofficial MultiROM porter.
+
+### Devices Maintained
+
+* Nexus 4
+* HTC One
+* Samsung Galaxy S IV i9505 (AT&T and GPE)
