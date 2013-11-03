@@ -15,6 +15,7 @@ The wikipage for each device must be named after it's codename, to reduce confus
 Only the **Name of Device** will be displayed as link text. It will link to the page **Codename**.
 
 -->
+Supported by Tasssadar
 
 * [[Google Nexus 7 (2013) [flo]|Flo]]
 * [[Google Nexus 4 [mako]|Mako]]
@@ -22,14 +23,14 @@ Only the **Name of Device** will be displayed as link text. It will link to the 
 
 ---
 
-(unofficial ports by Oblikas)
+Unofficial ports by Oblikas
 
 * [[Samsung Galaxy S IV (AT&T and GPE) [i9505]|i9505]]
 * [[HTC One [M7]|M7]]
 
 ---
 
-(discontinued)
+Discontinued
 
 * [[LG Optimus One/P500/V [P500]|P500]]
 
