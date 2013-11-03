@@ -8,11 +8,21 @@
 
 [XDA Thread](http://forum.xda-developers.com/showthread.php?t=2011403)
 
+### Status
+
+* Can install boot ROMs through USB Host
+* Ported Linux Distros
+  * Ubuntu Touch
+  * Mer + KDE Plasma Active
+  * Arch Linux
+  * Ubuntu Desktop (discontinued after 13.04)
+  * Bodhi Linux (discontinued in October 2013)
+
 ### Instructions
 
 1. [[Installing MultiROM|Grouper Installing MultiROM]] - How to install MultiROM, a custom kernel that supports kexec, and a specially modified TWRP recovery.
 2. [[Android ROM Multi-boot|Grouper Android ROM Multi-boot]] - How to install two or more Android ROMs side by side.
-3. [[Linux|Grouper Linux]] - How to install various Linux distros. Known supported distros on the Nexus 7 (2012) include Ubuntu Touch, Ubuntu Desktop, Bodhi Linux, Mer + KDE Plasma Active, Arch Linux, and more.
+3. [[Linux|Grouper Linux]] - How to install various Linux distros. 
 4. [[USB Drive Installation|Grouper USB Drive Installation]] - Install ROMs or Linux distros to external storage for booting with MultiROM.
 
 ### List of Linux distros
