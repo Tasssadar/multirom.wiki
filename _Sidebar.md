@@ -26,6 +26,12 @@ Only the **Name of Device** will be displayed as link text. It will link to the 
 * [[Samsung Galaxy S4 AT&T and GPE [i9505]|i9505]]
 * [[HTC One [M7]|M7]]
 
+---
+
+(discontinued)
+
+* [[LG Optimus One/P500/V|P500]]
+
 ### Developer Notes
 
 * [[Storing ROMs]]
