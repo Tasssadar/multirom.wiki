@@ -6,7 +6,9 @@ The primary component of MultiROM is a boot manager, which appears every time yo
 
 For more information, read the [[Introduction]]. After reading that, check the sidebar to start installing MultiROM, check the sidebar. The sidebar also contains developer documentation, for modders and porters.
 
----
+#### Screenshots
+
+![](http://i.imgur.com/hubXIXa.png)
 
 #### Features
 
