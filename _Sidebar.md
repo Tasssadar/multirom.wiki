@@ -1,7 +1,8 @@
-### About
+### About MultiROM
 
 * [[Home]]
 * [[Introduction]]
+* [[General Usage Guide]]
 
 ### Installation
 
