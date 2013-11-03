@@ -1,12 +1,10 @@
-## Google Nexus 7 (2012) [grouper]
-
 <!-- EDITOR'S NOTE
-Every wikipage about a certain device must be prefixed with it's codename to reduce confusion. For example:
-
-1. [[Name of Device|Codename]]
-
-Only the **Name of Device** will be displayed as link text. It will link to the page **Codename**.
+  Every wikipage about a certain device must be prefixed with it's codename to reduce confusion. For example:
+    1. [[Name of Device|Codename]]
+  Only the **Name of Device** will be displayed as link text. It will link to the page **Codename**.
 -->
+
+## Google Nexus 7 (2012) [grouper]
 
 [XDA Thread](http://forum.xda-developers.com/showthread.php?t=2011403)
 
