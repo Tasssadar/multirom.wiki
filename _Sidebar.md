@@ -19,7 +19,9 @@ Only the **Name of Device** will be displayed as link text. It will link to the 
 * [[Google Nexus 4 [mako]|Mako]]
 * [[Google Nexus 7 (2012) [grouper]|Grouper]]
 
-### Installation (Unofficial Ports)
+---
+
+(unofficial ports by Oblikas)
 
 * [[Samsung Galaxy S4 AT&T and GPE [i9505]|i9505]]
 * [[HTC One [M7]|M7]]
