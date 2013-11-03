@@ -8,6 +8,16 @@
 
 [XDA Thread](http://forum.xda-developers.com/showthread.php?t=2457063)
 
+### Status
+
+* Can install or boot ROMs through USB Host
+* Ported Linux Distros
+  * Ubuntu Touch
+  * Mer + KDE Plasma Active
+  * Arch Linux
+  * Ubuntu Desktop (discontinued after 13.04)
+  * Bodhi Linux (discontinued in October 2013)
+
 ### Installation and Usage
 
 1. [[Installing MultiROM|Flo Installing MultiROM]] - How to install MultiROM, a custom kernel that supports kexec, and a specially modified TWRP recovery.
