@@ -2,7 +2,7 @@
 
 * [[Home]]
 * [[Introduction]]
-* [[General Usage Guide]]
+* [[Using MultiROM]]
 
 ### Installation
 
