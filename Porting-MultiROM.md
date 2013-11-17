@@ -112,3 +112,6 @@ You'll probably use `multirom_zip` and `recoveryimage` targets. Once it's done, 
 
 # Porting kexec-hardboot patch
 Info about kexec-hardboot patch is/will be on [separate page](Porting-kexec-hardboot).
+
+# Further support
+Chances are you can find me on IRC - irc.freenode.net, channels #multirom or #twrp, nick Tassadar. [Webchat](https://webchat.freenode.net/?channels=#twrp,#multirom).
