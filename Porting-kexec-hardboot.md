@@ -18,7 +18,7 @@ Can be found [here in the patch for mako](https://gist.github.com/Tasssadar/6766
 Can be found [here in the patch for mako](https://gist.github.com/Tasssadar/6766757#file-mako-aosp-implement-kexec-hardboot-patch-L519). This method should contain some device-specific code which needs to be executed during the reboot sequence. Again, can be found in `restart.c` or `reboot.c` or something like that in your device's `arch/arm/mach-xxx`. Chances are you don't need to set anything in here.
 
 #### Configuring MultiROM's MR_KEXEC_MEM_MIN
-Back to MultiROM's configuration in the `BoardConfig.mk`. This is the value where kernel and initrd are loaded before reboot. It has to be in the first 150MB of System RAM, and it must not be rewrote during the reboot. Again, look at `/proc/iomem` and select something reasonable, for example flo System RAM's first bank spans from `0x80200000` to `0x88dfffff` and the mem-min value I've selected is `0x85000000`.
+Back to MultiROM's configuration in the `BoardConfig.mk`. This is the value where kernel and initrd are loaded before reboot. It has to be in the first 256MB of System RAM, and it must not be rewrote during the reboot. Again, look at `/proc/iomem` and select something reasonable, for example flo System RAM's first bank spans from `0x80200000` to `0x88dfffff` and the mem-min value I've selected is `0x85000000`.
 
     ...
     80200000-88dfffff : System RAM
