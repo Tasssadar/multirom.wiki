@@ -42,6 +42,8 @@ Discontinued
 * [[Add support for new ROM type]]
 * [[run on boot scripts]]
 * [[MultiROM Logs]]
+* [[Porting MultiROM]]
+* [[Porting kexec hardboot]]
 
 ---
 
