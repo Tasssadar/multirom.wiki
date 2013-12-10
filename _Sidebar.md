@@ -35,15 +35,18 @@ Discontinued
 
 * [[LG Optimus One/P500/V [P500]|P500]]
 
+### Porting MultiROM
+
+* [[Porting MultiROM]]
+* [[Porting kexec hardboot]]
+* [[MultiROM Logs]]
+
 ### Developer Notes
 
 * [[Storing ROMs]]
 * [[Booting Linux based ROMs using kexec]]
 * [[Add support for new ROM type]]
 * [[run on boot scripts]]
-* [[MultiROM Logs]]
-* [[Porting MultiROM]]
-* [[Porting kexec hardboot]]
 
 ---
 
