@@ -5,7 +5,7 @@
 * [[Using MultiROM]]
 * [[Maintainers]]
 
-### Installation
+### Supported Devices
 
 <!-- EDITOR'S NOTE
 
