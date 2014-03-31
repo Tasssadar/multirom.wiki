@@ -1,4 +1,4 @@
-### About
+## MultiROM
 
 * [[Home]]
 * [[Introduction]]
