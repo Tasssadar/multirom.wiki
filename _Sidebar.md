@@ -35,7 +35,7 @@ Supported by Tasssadar
 
 Unofficial Ports
 
-* [Samsung Galaxy S IV (AT&T and GPE Only)](http://forum.xda-developers.com/showthread.php?t=2491274) [i9505]
+* [Samsung Galaxy S IV](http://forum.xda-developers.com/showthread.php?t=2491274) [i9505]
 * [HTC One M7](http://forum.xda-developers.com/showthread.php?t=2460886) [m7]
   * [Verizon HTC ONE M7](http://forum.xda-developers.com/showthread.php?t=2684126) [m7vzw]
 * [HTC Droid DNA](http://forum.xda-developers.com/showthread.php?t=2627141)
