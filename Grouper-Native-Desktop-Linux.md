@@ -1,0 +1,76 @@
+Thanks to Canonical's research on [Ubuntu Desktop on Nexus devices](), the Nexus 7 (2012) has very good support for full featured Desktop Linux, rather than just Android. 
+
+Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone, but there are many great alternatives.
+
+## Supported Linux Distros
+
+* **KDE Plasma Active + Mer**
+  * [Download (Plasma Active 4.0 [20140121])](http://goo.im/devs/Tassadar/plasma/plasma_grouper_20140121.mrom) - More stable than old version.
+  * [Download (Plasma Active 3.0 [20130406])](https://docs.google.com/file/d/0B9ZvdqAbuJi2blQ0TDgweFFKTlU/edit)
+  * *Username/Password:* `mer/mer`, `root/mer`
+  * [Wiki](https://wiki.merproject.org/wiki/Community_Workspace/Tegra3/Nexus7)
+  * [Known Issues](https://wiki.merproject.org/wiki/Community_Workspace/Tegra3/Nexus7/PA_Known_Issues)
+  * [Tegra3 rootfs images](http://os.archlinuxarm.org/os/tegra/)
+* **Arch Linux ARM** (Follow the directions in the manual)
+  * [Manual](https://docs.google.com/document/d/1G9vF5v2TN2c6ocyb_hmD1ve7OK4GdCP84rfaXgiLmB4/edit)
+    * [XDA-Developers - Releasing the Arch Linux Manual for Nexus 7](http://forum.xda-developers.com/showthread.php?t=2368304)
+  * [Arch Linux Wiki](http://wiki.archlinux.org)
+* **Ubuntu Touch** - Use the [MultiROM Manager App](https://play.google.com/store/apps/details?id=com.tassadar.multirommgr&hl=en) to install it.
+
+---
+
+* Ubuntu Desktop (Discontinued after 13.04)
+  * [Download (13.04)]()
+  * *Installation Steps:* Download Ubuntu 13.04 image from here. Put the image in the memory of N7 or to USB flash drive and go to recovery. Select Advanced -> MultiROM -> Add ROM and choose "Ubuntu" as ROM type. Then select the Ubuntu's image and confirm. Clean installation of Ubuntu is 1.5gb big, and takes a while (10 minutes?) to install.
+  * [Wiki](https://wiki.ubuntu.com/Nexus7)
+* Bodhi Linux (Discontinued)
+  * [Download](https://docs.google.com/open?id=0B_0YEp-TlF2jZUZWd040R0NTTzA
+    * *Username/Password:* `armhf`/`bodhilinux`
+  * [Known Issues](http://forums.bodhilinux.com/index.php?/forum/40-nexus-7/)
+  * [Tegra3 rootfs images](http://sourceforge.net/projects/bodhilinux/files/ARMHF/Nexus7/)
+* **WebOS Alpha** (needs development)
+  * [Download (20130122)](http://www.mediafire.com/?3m58uuvysxiwypw)
+  * [WebOS MultiROM Packer](https://github.com/Tasssadar/webos_multirom_packer)
+  * [Tegra3 rootfs images](http://build.webos-ports.org/webos-ports/images/grouper/)
+
+## Installing a ROM
+
+(needs work)
+
+Each Linux distro has a few specific instructions, so check the links above.
+
+For more information, see the [Ubuntu Desktop Nexus 7 Manual](https://wiki.ubuntu.com/Nexus7) or the [Arch Linux ARM on Nexus 7 Manual](https://docs.google.com/document/d/1G9vF5v2TN2c6ocyb_hmD1ve7OK4GdCP84rfaXgiLmB4/edit)
+
+## Recommended Fixes
+
+### KDE Plasma Active + Mer
+
+> Credits to [lintz](http://forum.xda-developers.com/showpost.php?p=36573081&postcount=4) for the instructions
+
+Recomended "fixes" after first install (Mer, Plasma ndr) :
+
+Install custom keyboard (write this comands in terminal start with su and after the password for root by default mer)
+
+    zypper ar -G http://repo.pub.meego.com/home:/wonk...k:Testing.repo
+    zypper up maliit-active libmaliit-quick
+    killall -9 maliit-server
+
+Update the system (use su and root password first)
+
+    zypper ref && zypper up
+
+Install GUI package manager (same here su and root password)
+
+    zypper in apper
+
+## Creating Your Own `.mrom` Image
+
+* [XDA-Developers - Old Instructions (kept for reference)](http://forum.xda-developers.com/showpost.php?p=36573066&postcount=3)
+* [Booting Linux based ROMs using kexec](https://github.com/Tasssadar/multirom/wiki/Booting-Linux-based-ROMs-using-kexec)
+* [ZIP Template for MultiROM on Nexus 7](https://github.com/Tasssadar/multirom/tree/nexus7/installer)
+* [Ubuntu Desktop for Nexus 7 Wiki - Developing/Hacking](https://wiki.ubuntu.com/Nexus7/Developers)
+
+## Sources
+
+* [XDA-Developers - MultiROM for Nexus 7](http://forum.xda-developers.com/showthread.php?t=2011403)
+* [XDA-Developers - Linux Desktop ROM Installers](http://forum.xda-developers.com/showthread.php?t=2093797)
