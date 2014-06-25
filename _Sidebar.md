@@ -61,7 +61,7 @@ Discontinued
 
 * [[LG Optimus One/P500/V [P500]|P500]]
 
-### Alternative Operating Systems
+### Other OSes
 
 * [[Native Desktop Linux for Nexus 7 (2012)|Grouper Native Desktop Linux]] [grouper]
 * [[Booting Linux based ROMs using kexec]]
