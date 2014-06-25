@@ -19,13 +19,13 @@ Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone
 
 ---
 
-* Ubuntu Desktop (Discontinued after 13.04)
+* **Ubuntu Desktop** (Discontinued after 13.04)
   * [Download (13.04)](http://cdimage.ubuntu.com/releases/13.04/release/ubuntu-13.04-preinstalled-desktop-armhf+nexus7.img.gz)
   * *Installation Steps:* Download Ubuntu 13.04 image from here. Put the image in the memory of N7 or to USB flash drive and go to recovery. Select Advanced -> MultiROM -> Add ROM and choose "Ubuntu" as ROM type. Then select the Ubuntu's image and confirm. Clean installation of Ubuntu is 1.5gb big, and takes a while (10 minutes?) to install.
   * [Wiki](https://wiki.ubuntu.com/Nexus7)
     * [Usage](https://wiki.ubuntu.com/Nexus7/UsingTheDevice)
     * [FAQ](https://wiki.ubuntu.com/Nexus7/FAQ)
-* Bodhi Linux (Discontinued)
+* **Bodhi Linux** (Discontinued)
   * [Download](https://docs.google.com/open?id=0B_0YEp-TlF2jZUZWd040R0NTTzA)
     * *Username/Password:* `armhf`/`bodhilinux`
   * [Known Issues](http://forums.bodhilinux.com/index.php?/forum/40-nexus-7/)
