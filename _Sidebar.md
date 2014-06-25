@@ -30,7 +30,6 @@ Supported by Tasssadar
 * [Google Nexus 7 (2013)](http://forum.xda-developers.com/showthread.php?t=2457063) [flo]
 * [Google Nexus 4](http://forum.xda-developers.com/nexus-4/orig-development/mod-multirom-v21c-t2472295) [mako]
 * [Google Nexus 7 (2012)](http://forum.xda-developers.com/showthread.php?t=2011403) [grouper]
-  * [[Native Desktop Linux|Grouper Native Desktop Linux]] [grouper]
 
 ---
 
@@ -62,6 +61,12 @@ Discontinued
 
 * [[LG Optimus One/P500/V [P500]|P500]]
 
+### Alternative Operating Systems
+
+* [[Firefox OS]]
+* [[Booting Linux based ROMs using kexec]]
+* [[Native Desktop Linux for Nexus 7 (2012)|Grouper Native Desktop Linux]] [grouper]
+
 ### Porting MultiROM
 
 * [[Porting MultiROM]]
@@ -71,8 +76,6 @@ Discontinued
 ### Developer Notes
 
 * [[Storing ROMs]]
-* [[Booting Linux based ROMs using kexec]]
-* [[Firefox OS]]
 * [[Add support for new ROM type]]
 * [[run on boot scripts]]
 
