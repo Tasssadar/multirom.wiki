@@ -19,7 +19,7 @@ Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone
 ### Discontinued
 
 * **Ubuntu Desktop** (Discontinued after 13.04)
-  * *Installation Steps:* Download Ubuntu 13.04 image linked below. Put the image in the memory of N7 or to USB flash drive and go to recovery. Select Advanced -> MultiROM -> Add ROM and choose "Ubuntu" as ROM type. Then select the Ubuntu's image and confirm. Clean installation of Ubuntu is 1.5gb big, and takes a while (10 minutes?) to install.
+  * *Installation Steps:* Download Ubuntu 13.04 image linked below. Put the image in the memory of N7 or to USB flash drive and go to recovery. Select `Advanced -> MultiROM -> Add ROM` and choose **Ubuntu** as ROM type. Then select the Ubuntu's image and confirm. Clean installation of Ubuntu is 1.5gb big, and takes a while (10 minutes?) to install.
   * [Download (13.04)](http://cdimage.ubuntu.com/releases/13.04/release/ubuntu-13.04-preinstalled-desktop-armhf+nexus7.img.gz)
   * [Wiki](https://wiki.ubuntu.com/Nexus7)
     * [Usage](https://wiki.ubuntu.com/Nexus7/UsingTheDevice)
