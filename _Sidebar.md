@@ -37,13 +37,24 @@ Supported by Tasssadar
 Unofficial Ports
 
 * [Samsung Galaxy S IV](http://forum.xda-developers.com/showthread.php?t=2491274) [i9505]
-* [HTC One M7](http://forum.xda-developers.com/showthread.php?t=2460886) [m7]
-  * [Verizon HTC ONE M7](http://forum.xda-developers.com/showthread.php?t=2684126) [m7vzw]
+* [HTC ONE M7](http://forum.xda-developers.com/showthread.php?t=2460886) [m7]
+  * [HTC ONE M7 (Verizon)](http://forum.xda-developers.com/showthread.php?t=2684126) [m7vzw]
 * [HTC Droid DNA](http://forum.xda-developers.com/showthread.php?t=2627141)
   * [HTC J Butterfly](https://github.com/vroad/release/wiki/MultiROM-for-HTC-J-Butterfly)
+* [HTC ONE X (International/Tegra 3)](http://forum.xda-developers.com/showthread.php?t=2761149) [endeavor]
+* [LG Optimus G (E970 and E973)](http://forum.xda-developers.com/showthread.php?t=2745498) [lgog]
 * [LG Optimus 4X HD](http://forum.xda-developers.com/showthread.php?t=2655988)
 * [ASUS Transformer TF300T](http://forum.xda-developers.com/showthread.php?t=2644485)
 * [Sony Xperia M](http://forum.xda-developers.com/showthread.php?t=2599743)
+
+---
+
+In Development
+
+* [HTC ONE M8](http://forum.xda-developers.com/showthread.php?t=2782513) [m8]
+* [ASUS Transformer Prime TF101](http://forum.xda-developers.com/showthread.php?t=2709630) [tf101]
+  * [Instructions in Italian](http://www.androidiani.com/forum/google-nexus-7-modding/236294-experimental-multirom-v2-stock-rom-ubuntu.html)
+* [HTC ONE M7 (Sprint)](http://forum.xda-developers.com/showthread.php?t=2765839) [m7spr]
 
 ---
 
