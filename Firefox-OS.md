@@ -1,5 +1,3 @@
-Firefox OS 
-
 Firefox OS is treated like any typical Android ROM by MultiROM, so read the installation guide in the thread for your device.
 
 ### Supported Devices
