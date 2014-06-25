@@ -13,7 +13,6 @@ Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone
   * [Tegra3 rootfs images](http://os.archlinuxarm.org/os/tegra/)
 * **Arch Linux ARM** (Follow the directions in the manual)
   * [Manual](https://docs.google.com/document/d/1G9vF5v2TN2c6ocyb_hmD1ve7OK4GdCP84rfaXgiLmB4/edit)
-    * [XDA-Developers - Releasing the Arch Linux Manual for Nexus 7](http://forum.xda-developers.com/showthread.php?t=2368304)
   * [Arch Linux Wiki](http://wiki.archlinux.org)
 * **Ubuntu Touch** - Use the [MultiROM Manager App](https://play.google.com/store/apps/details?id=com.tassadar.multirommgr&hl=en) to install it.
 
@@ -76,3 +75,4 @@ Install GUI package manager (same here su and root password)
 
 * [XDA-Developers - MultiROM for Nexus 7](http://forum.xda-developers.com/showthread.php?t=2011403)
 * [XDA-Developers - Linux Desktop ROM Installers](http://forum.xda-developers.com/showthread.php?t=2093797)
+* [XDA-Developers - Releasing the Arch Linux Manual for Nexus 7](http://forum.xda-developers.com/showthread.php?t=2368304)
