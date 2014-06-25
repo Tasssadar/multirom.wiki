@@ -7,7 +7,7 @@ Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone
 * **KDE Plasma Active + Mer**
   * [Download (Plasma Active 4.0 [20140121])](http://goo.im/devs/Tassadar/plasma/plasma_grouper_20140121.mrom) - More stable than old version.
   * [Download (Plasma Active 3.0 [20130406])](https://docs.google.com/file/d/0B9ZvdqAbuJi2blQ0TDgweFFKTlU/edit)
-  * *Username/Password:* `mer/mer`, `root/mer`
+    * *Username/Password:* `mer/mer`, `root/mer`
   * [Wiki](https://wiki.merproject.org/wiki/Community_Workspace/Tegra3/Nexus7)
   * [Known Issues](https://wiki.merproject.org/wiki/Community_Workspace/Tegra3/Nexus7/PA_Known_Issues)
   * [Tegra3 rootfs images](http://os.archlinuxarm.org/os/tegra/)
