@@ -63,9 +63,9 @@ Discontinued
 
 ### Alternative Operating Systems
 
-* [[Firefox OS]]
-* [[Booting Linux based ROMs using kexec]]
 * [[Native Desktop Linux for Nexus 7 (2012)|Grouper Native Desktop Linux]] [grouper]
+* [[Booting Linux based ROMs using kexec]]
+* [[Firefox OS]]
 
 ### Porting MultiROM
 
