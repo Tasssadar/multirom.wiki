@@ -28,6 +28,7 @@ Supported by Tasssadar
 
 * [Google Nexus 5](http://forum.xda-developers.com/google-nexus-5/orig-development/mod-multirom-v21-t2571011) [hammerhead]
 * [Google Nexus 7 (2013)](http://forum.xda-developers.com/showthread.php?t=2457063) [flo]
+  * [Firefox OS](http://forum.xda-developers.com/showthread.php?t=2479192) [flo]
 * [Google Nexus 4](http://forum.xda-developers.com/nexus-4/orig-development/mod-multirom-v21c-t2472295) [mako]
 * [Google Nexus 7 (2012)](http://forum.xda-developers.com/showthread.php?t=2011403) [grouper]
   * [[Native Desktop Linux|Grouper Native Desktop Linux]] [grouper]
