@@ -16,7 +16,7 @@ Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone
   * [Arch Linux Wiki](http://wiki.archlinux.org)
 * **Ubuntu Touch** - Use the [MultiROM Manager App](https://play.google.com/store/apps/details?id=com.tassadar.multirommgr&hl=en) to install it.
 
----
+### Discontinued
 
 * **Ubuntu Desktop** (Discontinued after 13.04)
   * *Installation Steps:* Download Ubuntu 13.04 image linked below. Put the image in the memory of N7 or to USB flash drive and go to recovery. Select Advanced -> MultiROM -> Add ROM and choose "Ubuntu" as ROM type. Then select the Ubuntu's image and confirm. Clean installation of Ubuntu is 1.5gb big, and takes a while (10 minutes?) to install.
@@ -29,6 +29,9 @@ Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone
     * *Username/Password:* `armhf`/`bodhilinux`
   * [Known Issues](http://forums.bodhilinux.com/index.php?/forum/40-nexus-7/)
   * [Tegra3 rootfs images](http://sourceforge.net/projects/bodhilinux/files/ARMHF/Nexus7/)
+
+### Under Development
+
 * **WebOS Alpha** (needs development)
   * [Download (20130122)](http://www.mediafire.com/?3m58uuvysxiwypw)
   * [WebOS MultiROM Packer](https://github.com/Tasssadar/webos_multirom_packer)
