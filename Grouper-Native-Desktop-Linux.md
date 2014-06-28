@@ -37,14 +37,25 @@ Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone
   * [WebOS MultiROM Packer](https://github.com/Tasssadar/webos_multirom_packer)
   * [Tegra3 rootfs images](http://build.webos-ports.org/webos-ports/images/grouper/)
 
-## Installing a ROM
+## Ubuntu Desktop
 
-(needs work)
+[YouTube Video](https://www.youtube.com/watch?v=2iAoerwDWgI)
 
-Each Linux distro has a few specific instructions, so check the links above.
+For more information, see the [Ubuntu Desktop Nexus 7 Manual](https://wiki.ubuntu.com/Nexus7).
 
-For more information, see the [Ubuntu Desktop Nexus 7 Manual](https://wiki.ubuntu.com/Nexus7) or the [Arch Linux ARM on Nexus 7 Manual](https://docs.google.com/document/d/1G9vF5v2TN2c6ocyb_hmD1ve7OK4GdCP84rfaXgiLmB4/edit)
+### Installing KDE/Kubuntu-Desktop
 
+Unity is very buggy, slow, and just not a good fit on the Nexus 7.
+
+But surprisingly, [KDE works much better.](https://www.youtube.com/watch?v=OUD7VeL90e4) The text and UI elements can even be [resized to a more comfortable size.](https://www.youtube.com/watch?v=3lyGiRQfCic)
+
+### Installing KDE Plasma Active/Kubuntu Active
+
+[YouTube Video](https://www.youtube.com/watch?v=Bb7isMAmwW0)
+
+KDE Plasma Active is a special version of KDE specifically designed to be run on mobile devices, and has a far better suited multitasking Activities methodology, just like the Nokia N900, Palm Pre, or Android. 
+
+Now, Plasma Active can be installed as part of the experimental Kubuntu Active distro.
 ## Recommended Fixes
 
 ### KDE Plasma Active + Mer
