@@ -1,6 +1,6 @@
 Thanks to Canonical's research on [Ubuntu Desktop on Nexus devices](), the Nexus 7 (2012) has very good support for full featured Desktop Linux, rather than just Android. 
 
-Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone, but there are many great alternatives.
+Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone, and was never extended past the Nexus 7 (2012) with Tegra 3 processor.
 
 ## Supported Linux Distros
 
@@ -43,11 +43,32 @@ Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone
 
 For more information, see the [Ubuntu Desktop Nexus 7 Manual](https://wiki.ubuntu.com/Nexus7).
 
+The Unity Desktop Environment is very buggy, slow, and just not a good fit on the Nexus 7. If you want to use Ubuntu on the Nexus 7, it is strongly recommended to replace Unity with KDE or LXDE.
+
+### Keyboard with USB Host
+
+A USB keyboard can be very helpful for typing in long commands while working with the Nexus 7. Buy a USB OTG cable (not just any random microUSB to USB adapter), and the keyboard will work out of the box; no need for a powered USB hub.
+
+A mouse can also be plugged in using a USB hub, but the keyboard is the most important 
+
 ### Installing KDE/Kubuntu-Desktop
 
-Unity is very buggy, slow, and just not a good fit on the Nexus 7.
+Surprisingly, [KDE works much better than Unity.](https://www.youtube.com/watch?v=OUD7VeL90e4) The text and UI elements can even be [resized to a more comfortable size.](https://www.youtube.com/watch?v=3lyGiRQfCic)
 
-But surprisingly, [KDE works much better.](https://www.youtube.com/watch?v=OUD7VeL90e4) The text and UI elements can even be [resized to a more comfortable size.](https://www.youtube.com/watch?v=3lyGiRQfCic)
+First, make sure you have a WiFi connection activated.
+
+Open a Terminal by pressing the 4-square icon at the top-right, clicking **Show Onboard** to open the soft keyboard, and tap the keyboard combination `Ctrl-Alt-T`.
+
+To install, type this command to install a minimal version of KDE:
+
+    sudo apt-get install kde-plasma-desktop kubuntu-default-settings kde-config-gtk-style gtk3-engines-oxygen
+
+If you want everything included in the typical Kubuntu distro (such as Libreoffice), use this command:
+
+    sudo apt-get install kubuntu-desktop
+
+* [Source: WikiHow - Open a Terminal Window in Ubuntu](http://www.wikihow.com/Open-a-Terminal-Window-in-Ubuntu)
+* [Source: Ubuntu Wiki - Installing KDE on Ubuntu](https://help.ubuntu.com/community/InstallingKDE)
 
 ### Installing KDE Plasma Active/Kubuntu Active
 
@@ -55,7 +76,8 @@ But surprisingly, [KDE works much better.](https://www.youtube.com/watch?v=OUD7V
 
 KDE Plasma Active is a special version of KDE specifically designed to be run on mobile devices, and has a far better suited multitasking Activities methodology, just like the Nokia N900, Palm Pre, or Android. 
 
-Now, Plasma Active can be installed as part of the experimental Kubuntu Active distro.
+Now, Plasma Active can be installed as part of the experimental Kubuntu Active distro on Ubuntu 13.04 Desktop.
+
 ## Recommended Fixes
 
 ### KDE Plasma Active + Mer
