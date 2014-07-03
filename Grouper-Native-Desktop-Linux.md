@@ -47,28 +47,57 @@ The Unity Desktop Environment is very buggy, slow, and just not a good fit on th
 
 ### Keyboard with USB Host
 
-A USB keyboard can be very helpful for typing in long commands while working with the Nexus 7. Buy a USB OTG cable (not just any random microUSB to USB adapter), and the keyboard will work out of the box; no need for a powered USB hub.
+A USB keyboard is not required, but can be extremely helpful. Buy a USB OTG cable (not just any random microUSB to USB adapter), and the keyboard will work out of the box; no need for a powered USB hub.
 
 A mouse can also be plugged in using a USB hub, but the keyboard is the most important 
 
-### Installing KDE/Kubuntu-Desktop
+### Installing KDE
 
-Surprisingly, [KDE works much better than Unity.](https://www.youtube.com/watch?v=OUD7VeL90e4) The text and UI elements can even be [resized to a more comfortable size.](https://www.youtube.com/watch?v=3lyGiRQfCic)
+Surprisingly, [Desktop KDE works much better than Unity.](https://www.youtube.com/watch?v=OUD7VeL90e4) The text and UI elements can even be [resized to a more comfortable size.](https://www.youtube.com/watch?v=3lyGiRQfCic)
+
+Alternatively, KDE Plasma Active, a new interface built specifically for tablets, can also be installed.
 
 First, make sure you have a WiFi connection activated.
 
 Open a Terminal by pressing the 4-square icon at the top-right, clicking **Show Onboard** to open the soft keyboard, and tap the keyboard combination `Ctrl-Alt-T`.
 
-To install, type this command to install a minimal version of KDE:
+To install, type this command to install a minimal version of KDE, and press Enter:
 
     sudo apt-get install kde-plasma-desktop kubuntu-default-settings kde-config-gtk-style gtk3-engines-oxygen
 
-If you want everything included in the typical Kubuntu distro (such as Libreoffice), use this command:
+If you want everything included in the typical Kubuntu distro (such as Libreoffice), use this command and press Enter:
 
     sudo apt-get install kubuntu-desktop
 
+Finally, if you want to try out the new KDE Plasma Active, which has a touch friendly UI built for tablets, use this command and press Enter:
+
+    sudo apt-get install kubuntu-active
+
+Don't forget to type `y` and Enter again to confirm installation.
+
+Eventually, halfway through the installation, the program will ask you whether you want to change display managers. It is recommended that you stick with Lightdm, so that the onscreen keyboard remains the same.
+
+Next, configure Lightdm to start KDE by default instead of Unity:
+
+    sudo /usr/lib/lightdm/lightdm-set-defaults -s kde-plasma
+
+Finally, log out (rather than restarting or turning off), tap the Ubuntu icon next to the user name, and choose **KDE Plasma Workspaces**. Then type in your password and log in. If you need an onscreen keyboard to type, tap the Accessibility Icon (a spread eagled man in a circle), and click **Show Onboard**.
+
 * [Source: WikiHow - Open a Terminal Window in Ubuntu](http://www.wikihow.com/Open-a-Terminal-Window-in-Ubuntu)
 * [Source: Ubuntu Wiki - Installing KDE on Ubuntu](https://help.ubuntu.com/community/InstallingKDE)
+
+### Configuring KDE for the Nexus 7
+
+KDE needs a little more configuration on the Nexus 7 for optimal performance.
+
+Here are a few issues:
+
+* Panel, Font, Icon Resizing - Can be easily resized, so that they are large enough to click and drag with a finger.
+* Autorotate
+* Onscreen Keyboard - needs fixing
+* NetworkManager and Bluetooth
+
+### Removing Unity
 
 ### Installing KDE Plasma Active/Kubuntu Active
 
