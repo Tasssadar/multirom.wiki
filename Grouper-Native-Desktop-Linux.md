@@ -2,7 +2,7 @@ Thanks to Canonical's research on [Ubuntu Desktop on Nexus devices](), the Nexus
 
 Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone, and was never extended past the Nexus 7 (2012) with Tegra 3 processor.
 
-Currently, the best distros to use are Mer + KDE Plasma Active, as well as Arch Linux. Ubuntu Desktop requires quite a bit of extra hacking to make it usable.
+Currently, the best distros to use are Mer + KDE Plasma Active, as well as Arch Linux. Ubuntu Desktop requires quite a bit of extra hacking to make it usable again, and 13.04 is no longer supported, making the task a bit harder.
 
 ## Supported Linux Distros
 
