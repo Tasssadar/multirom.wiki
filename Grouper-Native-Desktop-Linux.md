@@ -2,6 +2,8 @@ Thanks to Canonical's research on [Ubuntu Desktop on Nexus devices](), the Nexus
 
 Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone, and was never extended past the Nexus 7 (2012) with Tegra 3 processor.
 
+Currently, the best distros to use are Mer + KDE Plasma Active, as well as Arch Linux. Ubuntu Desktop requires quite a bit of extra hacking to make it usable.
+
 ## Supported Linux Distros
 
 * **KDE Plasma Active + Mer**
@@ -69,10 +71,6 @@ If you want everything included in the typical Kubuntu distro (such as Libreoffi
 
     sudo apt-get install kubuntu-desktop
 
-Finally, if you want to try out the new KDE Plasma Active, which has a touch friendly UI built for tablets, use this command and press Enter:
-
-    sudo apt-get install kubuntu-active
-
 Don't forget to type `y` and Enter again to confirm installation.
 
 Eventually, halfway through the installation, the program will ask you whether you want to change display managers. It is recommended that you stick with Lightdm, so that the onscreen keyboard remains the same.
@@ -83,6 +81,8 @@ Next, configure Lightdm to start KDE by default instead of Unity:
 
 Finally, log out (rather than restarting or turning off), tap the Ubuntu icon next to the user name, and choose **KDE Plasma Workspaces**. Then type in your password and log in. If you need an onscreen keyboard to type, tap the Accessibility Icon (a spread eagled man in a circle), and click **Show Onboard**.
 
+KDE will now be started. However, it probably needs to be configured for optimal performance.
+
 * [Source: WikiHow - Open a Terminal Window in Ubuntu](http://www.wikihow.com/Open-a-Terminal-Window-in-Ubuntu)
 * [Source: Ubuntu Wiki - Installing KDE on Ubuntu](https://help.ubuntu.com/community/InstallingKDE)
 
@@ -92,9 +92,10 @@ KDE needs a little more configuration on the Nexus 7 for optimal performance.
 
 Here are a few issues:
 
-* Panel, Font, Icon Resizing - Can be easily resized, so that they are large enough to click and drag with a finger.
+* Panel, Font, Icon Resizing - Can be easily resized, so that they are large enough to click and drag with a finger. Go to System Settings and experiment with the config that works for you.
 * Autorotate
 * Onscreen Keyboard - needs fixing
+  * Go to the KDE Menu, System Settings, under System Administration click Startup and Shutdown, click the Add Program button, find Onboard under Utilities, and add it to start it up every time.
 * NetworkManager and Bluetooth
 
 ### Removing Unity
@@ -106,6 +107,10 @@ Here are a few issues:
 KDE Plasma Active is a special version of KDE specifically designed to be run on mobile devices, and has a far better suited multitasking Activities methodology, just like the Nokia N900, Palm Pre, or Android. 
 
 Now, Plasma Active can be installed as part of the experimental Kubuntu Active distro on Ubuntu 13.04 Desktop.
+
+    sudo apt-get install kubuntu-active
+
+Unfortunately, mouse and touchscreen support doesn't work well during testing, so use the Mer variant of Plasma Active instead of on Ubuntu.
 
 ## Recommended Fixes
 
