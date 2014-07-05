@@ -88,15 +88,18 @@ KDE will now be started. However, it probably needs to be configured for optimal
 
 ### Configuring KDE for the Nexus 7
 
+(needs work)
+
 KDE needs a little more configuration on the Nexus 7 for optimal performance.
 
-Here are a few issues:
+Here are a few issues that exist on 13.04 (according to Muktware, KDE ran perfectly in 12.10, so try that out). The fixes do exist and shouldn't be too hard, but people haven't made them yet.
 
 * Panel, Font, Icon Resizing - Can be easily resized, so that they are large enough to click and drag with a finger. Go to System Settings and experiment with the config that works for you.
 * Autorotate
 * Onscreen Keyboard - needs fixing
   * Go to the KDE Menu, System Settings, under System Administration click Startup and Shutdown, click the Add Program button, find Onboard under Utilities, and add it to start it up every time.
-* NetworkManager and Bluetooth
+* NetworkManager and Bluetooth - These need to be reconfigured.
+* Touchscreen issues - For some reason, sometimes the touchscreen is unable to click on the panel or desktop, even though the mouse works fine.
 
 ### Removing Unity
 
