@@ -1,4 +1,4 @@
-Thanks to Canonical's research on [Ubuntu Desktop on Nexus devices](), the Nexus 7 (2012) has very good support for full featured Desktop Linux, rather than just Android. 
+Thanks to Canonical's research on [Ubuntu Desktop on Nexus devices](), the Nexus 7 (2012) has very good support for full featured Desktop Linux, rather than just Android. The Nexus 7 is also capable of using a USB keyboard and mouse using a USB Host adapter, without the need for an external power supply.
 
 Unfortunately, Ubuntu Desktop was discontinued after the rollout of Ubuntu Phone, and was never extended past the Nexus 7 (2012) with Tegra 3 processor.
 
