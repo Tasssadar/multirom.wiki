@@ -15,7 +15,7 @@ Ubuntu Desktop requires quite a bit of extra hacking to make it usable again, an
   * [Wiki](https://wiki.merproject.org/wiki/Community_Workspace/Tegra3/Nexus7)
   * [Known Issues](https://wiki.merproject.org/wiki/Community_Workspace/Tegra3/Nexus7/PA_Known_Issues)
   * [Tegra3 rootfs images](http://os.archlinuxarm.org/os/tegra/)
-* **Arch Linux ARM** (Follow the directions in the manual)
+* **Arch Linux ARM** (Follow the directions in the manual, then check the Arch Linux Wiki for deeper mods)
   * [Manual](https://docs.google.com/document/d/1G9vF5v2TN2c6ocyb_hmD1ve7OK4GdCP84rfaXgiLmB4/edit)
   * [Arch Linux Wiki](http://wiki.archlinux.org)
 * **Ubuntu Touch** - Use the [MultiROM Manager App](https://play.google.com/store/apps/details?id=com.tassadar.multirommgr&hl=en) to install it.
