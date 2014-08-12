@@ -39,15 +39,7 @@ If your device supports alternative Linux-based operating systems, you can also 
 
 Ubuntu Touch requires 2.5 GB or at least 5% free space on your flash drive **after installation**. 
 
-1. Download the file  `<version-name>-preinstalled-touch-armhf.zip` from [here.](http://cdimage.ubuntu.com/ubuntu-touch/daily-preinstalled/current/)
-  * The `<version-name>` is something similar to `saucy` or `trusty`.
-2. Download the file `<version-name>-preinstalled-touch-armel+<codename>.zip` from [here.](http://cdimage.ubuntu.com/ubuntu-touch/daily-preinstalled/current/)
-  * The `<codename>` should match the one your for device. Our instructions in the sidebar will tell you what that codename is.
-  * Make sure the version name is the same as the first file you downloaded. (something similar to `saucy` or `trusty`)
-3. Put both ZIP files to your `/sdcard`.
-4. Boot to to recovery, select `Advanced -> MultiROM -> Add ROM`.
-5. Select **Ubuntu Touch** as ROM type, and proceed with installation.
-6. If it is installed to USB drive, it takes quite a while to boot up, and it might even enter sleep mode before showing any real graphics, just wake it up using power button.
+Ubuntu touch installation can be done only via the MultiROM Manager Android app, all other methods are deprecated.
 
 ### Installing to a USB drive (Supported devices only)
 
