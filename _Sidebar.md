@@ -45,6 +45,7 @@ Unofficial Ports
 * [LG Optimus 4X HD](http://forum.xda-developers.com/showthread.php?t=2655988)
 * [ASUS Transformer TF300T](http://forum.xda-developers.com/showthread.php?t=2644485)
 * [Sony Xperia M](http://forum.xda-developers.com/showthread.php?t=2599743)
+* [Motorola Moto E] (http://forum.xda-developers.com/moto-e/orig-development/mod-aug-21-multirom-v28-unofficial-t2864904)
 
 ---
 
