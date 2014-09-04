@@ -5,7 +5,7 @@
 * [[Using MultiROM]]
 * [[Maintainers]]
 
-### Supported Devices
+### Officially supported devices
 
 <!-- EDITOR'S NOTE
 
@@ -46,8 +46,8 @@ Unofficial Ports
 * [ASUS Transformer TF300T](http://forum.xda-developers.com/showthread.php?t=2644485)
 * [Sony Xperia M](http://forum.xda-developers.com/showthread.php?t=2599743)
 * [Motorola Moto E] (http://forum.xda-developers.com/moto-e/orig-development/mod-aug-21-multirom-v28-unofficial-t2864904)
-* [Sony Xperia Z] (http://forum.xda-developers.com/xperia-z/orig-development/mod-multirom-v27-t2843976)
-* [Sony Xperia ZL] (http://forum.xda-developers.com/xperia-zl/orig-development/mod-multirom-v28-t2865686)
+* [Sony Xperia Z] (http://forum.xda-developers.com/xperia-z/orig-development/mod-multirom-v27-t2843976) [yuga]
+* [Sony Xperia ZL] (http://forum.xda-developers.com/xperia-zl/orig-development/mod-multirom-v28-t2865686) [odin]
 
 ---
 
