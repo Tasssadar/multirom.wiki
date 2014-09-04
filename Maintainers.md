@@ -18,3 +18,13 @@ An unofficial MultiROM porter.
 * Nexus 4
 * HTC One
 * Samsung Galaxy S IV i9505 (AT&T and GPE)
+
+
+## Olivier (olivieer)
+
+A MultiROM maintainer.
+
+### Devices Maintained
+
+* Sony Xperia Z
+* Sony Xperia ZL
