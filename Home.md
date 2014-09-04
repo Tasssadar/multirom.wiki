@@ -6,7 +6,7 @@ For more information, read the [[Introduction]]. After that, check the sidebar t
 
 #### Screenshots
 
-![](http://i.imgur.com/hubXIXa.png)
+![](http://team-simplicit.com/misc/mrom1.png)
 
 See [MultiROM in action](http://www.youtube.com/watch?v=JDnDNxqfSaw) in this video.
 
