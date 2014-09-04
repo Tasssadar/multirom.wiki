@@ -2,7 +2,7 @@
 
 The primary component of MultiROM is a boot manager, which appears every time your device starts and lets you choose ROM to boot.
 
-For more information, read the [[Introduction]]. After reading that, check the sidebar to start installing MultiROM, check the sidebar. The sidebar also contains developer documentation, for modders and porters.
+For more information, read the [[Introduction]]. After that, check the sidebar to start installing MultiROM. The sidebar also contains a developer documentation for modders and porters.
 
 #### Screenshots
 
