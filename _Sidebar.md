@@ -48,7 +48,7 @@ Unofficial Ports
 * [Sony Xperia M](http://forum.xda-developers.com/showthread.php?t=2599743) [nicki]
 * [Sony Xperia Z] (http://forum.xda-developers.com/xperia-z/orig-development/mod-multirom-v27-t2843976) [yuga]
 * [Sony Xperia ZL] (http://forum.xda-developers.com/xperia-zl/orig-development/mod-multirom-v28-t2865686) [odin]
-
+* [Oneplus One] (http://forum.xda-developers.com/oneplus-one/development/mod-multirom-v26-t2835738) [bacon]
 ---
 
 In Development
