@@ -9,6 +9,7 @@ The original creator of MultiROM.
 * Nexus 4
 * Nexus 7 (2013)
 
+
 ## Oblikas
 
 An unofficial MultiROM porter.
@@ -28,3 +29,12 @@ A MultiROM maintainer.
 
 * Sony Xperia Z
 * Sony Xperia ZL
+
+
+## KINGbabasula
+
+A MultiROM maintainer.
+
+### Devices Maintained
+
+* Oneplus One
