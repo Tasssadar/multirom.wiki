@@ -5,8 +5,9 @@ The original creator of MultiROM.
 ### Devices Maintained
 
 * LG Optimus One/P500/V
-* Nexus 7 (2012)
 * Nexus 4
+* Nexus 5
+* Nexus 7 (2012)
 * Nexus 7 (2013)
 
 
