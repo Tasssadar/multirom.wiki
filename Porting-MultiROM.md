@@ -30,6 +30,7 @@ Now, you'll be adding options to BoardConfig.mk and also adding some files into 
     MR_INIT_DEVICES := device/lge/mako/mr_init_devices.c
     MR_RD_ADDR := 0x82500000
     MR_DPI := hdpi
+    MR_DPI_FONT := 216
     MR_FSTAB := device/lge/mako/twrp.fstab
     MR_KEXEC_MEM_MIN := 0x85000000
     MR_INFOS := device/lge/mako/mrom_infos
@@ -62,6 +63,9 @@ DPI category of the device. Font size and DPI_MUL are set according to this valu
 
 #### MR_DPI_MUL
 This value specifies a coefficient to all pixel lenghts in MultiROM UI. The theme was initially made for 1280x800, so grouper and mako both have `MR_DPI_MUL := 1` and flo has `MR_DPI_MUL := 1.5`. If not speicified otherwise, MR_DPI sets MR_DPI_MUL to 1 for hdpi and to 1.5 for xhdpi.
+
+#### MR_DPI_FONT
+DPI value passed to libfreetype font rendering. Doesn't really correspond to real dpi of the display for some reason, so just try different values and see what looks good. For example mako with 4.5' at 768x1280 has 216 and hammerhead with 4.95' at 1080x1920 has 340.
 
 #### MR_DISABLE_ALPHA
 If set to `true`, alpha background for the "message boxes" is disabled. Use this if it takes a long time to render this background on your device.
