@@ -52,7 +52,7 @@ const char *mr_init_devices[] =
     NULL // must be NULL-terminated
 }
 ```
-MultiROM needs to initialize MMC blocks, framebuffer, inputs and some things for ADB. Take a look at [mako's mr_init_devices.c](https://github.com/Tasssadar/android_device_lge_mako/blob/cm-10.2-mrom/mr_init_devices.c) for inspiration. `find /sys | grep uevent | grep *the_thingIwantToInit*` is your friend.
+MultiROM needs to initialize MMC blocks, framebuffer, inputs and some things for ADB. Take a look at [mako's mr_init_devices.c](https://github.com/Tasssadar/android_device_lge_mako/blob/android-4.4-mrom/mr_init_devices.c) for inspiration. `find /sys | grep uevent | grep *the_thingIwantToInit*` is your friend.
 
 #### MR_RD_ADDR
 This option might not be needed for your device. It sets address in boot.img to unpack ramdisk into, and most devices can handle MultiROM changes even without this option. But, some devices (Nexus 7 and Nexus 4) will panic on boot when the ramdisk is bigger than expected.
