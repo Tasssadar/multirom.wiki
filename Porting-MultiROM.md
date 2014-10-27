@@ -10,7 +10,7 @@ MultiROM is not as flexible as TWRP by far. It has only been ported to Nexus or 
 
 # Prerequisites
 * Android 4.1+ tree
-* TWRP ported to your device. [There are guides on the internets how to do that.](http://forum.xda-developers.com/showthread.php?p=32965365)
+* TWRP ported to your device. [There are guides on the internet on how to do that.](http://forum.xda-developers.com/showthread.php?p=32965365)
 * Kernel sources
 
 # Downloading sources
