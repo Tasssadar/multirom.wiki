@@ -20,6 +20,8 @@ Just clone [TWRP](https://github.com/Tasssadar/Team-Win-Recovery-Project), [Mult
     git clone https://github.com/Tasssadar/Team-Win-Recovery-Project.git bootable/recovery  
     git clone https://github.com/Tasssadar/multirom.git system/extras/multirom  
     git clone https://github.com/Tasssadar/libbootimg.git system/extras/libbootimg
+    cd system/extras/multirom
+    git submodule update --init
 
 # Setting-up the device folder
 This is assuming you have device folder already set-up for building TWRP. If not, go do that, guides are elsewhere.  
