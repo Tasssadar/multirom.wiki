@@ -4,7 +4,7 @@ MultiROM is not as flexible as TWRP by far. It has only been ported to Nexus or 
 * MultiROM currently only handles devices which don't mount `/data`, `/system` or `/cache` in *.rc files but use fstab instead. This can be workaround by using a hook callback during the boot preparation steps in MultiROM, more on that later.
 * MultiROM is currently tested only on devices which use ext4 for their partitions. It is very likely that the code will require modifications to support other types of filesystems.
 * Framebuffer code is not as flexible as TWRP's, though it support some of its flags.
-* Touchscreen input code might not support your touchscreen, as OEMs like to use non-standard protocols. This can be easily fixed by writing your own handler, see [input_type_a.c](https://github.com/Tasssadar/multirom/blob/master/input_type_a.c) and [input_type_b.c](https://github.com/Tasssadar/multirom/blob/master/input_type_b.c) as examples.
+* Touchscreen input code might not support your touchscreen, as OEMs like to use non-standard protocols. This can be easily fixed by writing your own handler, see [input_type_a.c](https://github.com/Caio99BR/multirom/blob/master/lib/input_type_a.c) and [input_type_b.c](https://github.com/Caio99BR/multirom/blob/master/lib/input_type_b.c) as examples.
 
 **To wrap it up, it is very likely you're gonna need at least some idea about programming in C to port MultiROM.**
 
