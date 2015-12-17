@@ -117,7 +117,7 @@ make multirom_uninstaller # builds uninstaller ZIP
 You'll probably use `multirom_zip` and `recoveryimage` targets. Once it's done, flash the recovery and the ZIP file and see how's it working. Remember, MultiROM [logs into kmsg](Multirom-logs).
 
 # Porting kexec-hardboot patch
-Info about kexec-hardboot patch is/will be on [separate page](Porting-kexec-hardboot).
+Info about kexec-hardboot patch is on a [separate page](Porting-kexec-hardboot).
 
 # Further support
 Chances are you can find me on IRC - irc.freenode.net, channels #multirom or #twrp, nick Tassadar. [Webchat](https://webchat.freenode.net/?channels=#twrp,#multirom).
