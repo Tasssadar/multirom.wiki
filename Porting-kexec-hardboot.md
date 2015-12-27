@@ -1,6 +1,5 @@
 # Notes
 * You're gonna need at least some knowledge about C language and kernel structure.
-* The patch does not support devices with dtb yet.
 
 # Porting the patch
 This consists of simply taking [the patch](https://gist.github.com/Tasssadar/6766757) from some other device and trying to apply it as much as possible. Some SoC-specific parts will obviously fail, try to find their equivalents in your kernel tree:
