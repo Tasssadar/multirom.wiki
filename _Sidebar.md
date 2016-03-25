@@ -59,6 +59,7 @@ In Development
 * [ASUS Transformer Prime TF101](http://forum.xda-developers.com/showthread.php?t=2709630) [tf101]
   * [Instructions in Italian](http://www.androidiani.com/forum/google-nexus-7-modding/236294-experimental-multirom-v2-stock-rom-ubuntu.html)
 * [HTC ONE M7 (Sprint)](http://forum.xda-developers.com/showthread.php?t=2765839) [m7spr]
+* [OnePlus X](http://forum.xda-developers.com/oneplus-x/orig-development/mod-multirom-v32-t3316937) [onyx]
 
 ---
 
