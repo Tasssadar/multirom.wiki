@@ -1,3 +1,5 @@
+
+
 ## Notes
 MultiROM is not as flexible as TWRP by far. It has only been ported to Nexus or close-to-nexus devices, so here's (rough) list of the limitations:
 * It only supports devices with storage in `/data/media/`. Physical SD cards are not supported because of how slow and generally awful they are, but some devices have "fake" /sdcard on separate partition, which is not supported as of yet.
