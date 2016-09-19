@@ -87,8 +87,9 @@ Value passed as `--mem-min` to kexec call. More on that later.
 Path to folder with rom_infos for the recovery. Recovery enables/disables installation options according to present info files. Currently supported are:
 * `ubuntu.txt` - for Ubuntu Desktop, currently only on grouper.
 * `ubuntu_touch.txt` - for Ubuntu Touch
+* `sailfishos.txt` - for SailfishOS
 
-Look at [grouper's mrom_infos folder](https://github.com/Tasssadar/device_asus_grouper/tree/cm-10.2-mrom/mrom_infos) for inspiration.
+Look at [grouper's mrom_infos folder](https://github.com/Tasssadar/device_asus_grouper/tree/cm-10.2-mrom/mrom_infos) or [hammerhead's mrom_infos folder](https://github.com/Tasssadar/android_device_lge_hammerhead/tree/android-5.0-mrom/multirom/infos) for inspiration.
 
 #### MR_DEVICE_HOOKS and MR_DEVICE_HOOKS_VER
 If needed, specifies path to .c file with device-specific hooks and it's version. Only `MR_DEVICE_HOOKS_VER := 1` with one hook is available at this time, and the file should look like this:
